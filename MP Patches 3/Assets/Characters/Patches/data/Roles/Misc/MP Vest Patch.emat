@@ -1,0 +1,5 @@
+MatPBRBasic {
+ BCRMap "{4957E5C1F30AB38E}Assets/Characters/Patches/data/Roles/Misc/MP chest.edds"
+ NormalPower 2
+ NMOMap "{A838514AEE03781A}Assets/Characters/Patches/data/Roles/Misc/MP chest normal.edds"
+}

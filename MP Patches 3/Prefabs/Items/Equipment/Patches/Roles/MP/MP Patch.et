@@ -1,0 +1,30 @@
+GameEntity : "{B6CC74F306F54A8D}Prefabs/Items/Equipment/Patches/Patch_Base.et" {
+ ID "5DB09136945FC6DB"
+ components {
+  InventoryItemComponent "{5DB09136B1C985CE}" {
+   Attributes SCR_ItemAttributeCollection "{5DB09136B1C985C1}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5DB09136B1C985EB}" {
+     Name "MP Shoulder Patch"
+     Description "MP Shoulder Patch"
+    }
+   }
+  }
+  MeshObject "{5DB09136B1C985B5}" {
+   Object "{02DF75C563B62E33}Assets/Characters/Patches/rhs_patch_usmc_recon.xob"
+   Materials {
+    MaterialAssignClass "{684AEDCA24D7C30D}" {
+     SourceMaterial "rhs_patch_usmc_id_1"
+     AssignedMaterial "{81AF5568A03814CE}Assets/Characters/Patches/data/Roles/EOD/MP Black.emat"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5DB09136B1C9859A}" {
+   WornMaterialsOverride {
+    "{81AF5568A03814CE}Assets/Characters/Patches/data/Roles/EOD/MP Black.emat"
+   }
+   ItemMaterialsOverride {
+    "{81AF5568A03814CE}Assets/Characters/Patches/data/Roles/EOD/MP Black.emat"
+   }
+  }
+ }
+}

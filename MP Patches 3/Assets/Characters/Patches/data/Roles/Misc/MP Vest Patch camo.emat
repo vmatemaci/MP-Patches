@@ -1,0 +1,5 @@
+MatPBRBasic {
+ BCRMap "{53E5C4DA73D5CC6B}Assets/Characters/Patches/data/Roles/Misc/MP chest camo.edds"
+ NormalPower 2
+ NMOMap "{B166D4580BEEB03B}Assets/Characters/Patches/data/Roles/Misc/MP chest camo normal.edds"
+}

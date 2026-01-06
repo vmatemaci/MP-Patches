@@ -1,0 +1,8 @@
+MatPBRBasic {
+ AllowUserAlphaBias 1
+ DisableUserAphaInShadow 1
+ BCRMap "{7501241D16552E7D}Assets/Characters/Patches/data/Roles/EOD/MP Tan.edds"
+ OpacityMap "{70A53F4EA373F142}Assets/Characters/Basebody/Data/HeadClipping_A.edds"
+ NormalPower 2
+ NMOMap "{E2AD4729A311212A}Assets/Characters/Patches/data/Roles/EOD/MP normal.edds"
+}

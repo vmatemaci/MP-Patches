@@ -1,0 +1,39 @@
+GameEntity : "{B6CC74F306F54A8D}Prefabs/Items/Equipment/Patches/Patch_Base.et" {
+ ID "5DB09136945FC6DB"
+ components {
+  InventoryItemComponent "{5DB09136B1C985CE}" {
+   Attributes SCR_ItemAttributeCollection "{5DB09136B1C985C1}" {
+    ItemDisplayName SCR_ItemHintUIInfo "{5DB09136B1C985EB}" {
+     Name "Military Police Camo Vest Patch"
+     Description "31B Occupational Vest Patch"
+    }
+    CustomAttributes {
+     RHS_CustomAttributes "{5DB8F5B98D9963BA}" {
+      m_sCompatibleSlotNames {
+       "PatchBack" "ChestVelcro" "BackVelcro"
+      }
+     }
+    }
+   }
+  }
+  MeshObject "{5DB09136B1C985B5}" {
+   Object "{1135C6141841E870}Assets/Characters/Patches/rhs_patch_sobr_svet.xob"
+   Materials {
+    MaterialAssignClass "{684CE4CE2182E92A}" {
+     SourceMaterial "sobrsvet"
+     AssignedMaterial "{A15058CBD98BC4B2}Assets/Characters/Patches/data/Roles/Misc/MP Vest Patch camo.emat"
+    }
+   }
+  }
+  BaseLoadoutClothComponent "{5DB09136B1C9859A}" {
+   Animate 1
+   WornMaterialsOverride {
+    "{A15058CBD98BC4B2}Assets/Characters/Patches/data/Roles/Misc/MP Vest Patch camo.emat"
+   }
+   ItemMaterialsOverride {
+    "{A15058CBD98BC4B2}Assets/Characters/Patches/data/Roles/Misc/MP Vest Patch camo.emat"
+   }
+  }
+ }
+ coords 0 0 -0.549
+}
