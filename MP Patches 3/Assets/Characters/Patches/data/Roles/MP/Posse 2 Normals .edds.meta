@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{70C3A9E2C50BCC56}Assets/Characters/Patches/data/Posse 2 Normals .edds"
+ Name "{70C3A9E2C50BCC56}Assets/Characters/Patches/data/Roles/MP/Posse 2 Normals .edds"
  Configurations {
   PNGResourceClass PC : "{DC555BD399D92412}Configs/System/ResourceTypes/PC/TextureUnspecified.conf" {
   }

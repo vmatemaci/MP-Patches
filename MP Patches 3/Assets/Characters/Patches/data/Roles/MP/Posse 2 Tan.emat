@@ -1,5 +1,6 @@
 MatPBRBasic {
+ Color 0.733 0.733 0.733 1
  RoughnessScale 4.036
- BCRMap "{46A711152FF6D60A}Assets/Characters/Patches/data/Posse 2 Base Color.edds"
- NMOMap "{B0D8018FC319D7B3}Assets/Characters/Patches/data/Posse 2 Base Color normals.edds"
+ BCRMap "{D732D6C0123D06BD}Assets/Characters/Patches/data/Roles/MP/Posse 2 Base Color v2.edds"
+ NMOMap "{FD6FEDEF10387FC2}Assets/Characters/Patches/data/Roles/MP/Posse 2 Base Color v2 normals .edds"
 }
